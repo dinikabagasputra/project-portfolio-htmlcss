@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-size: 16px;
+    font-family: 'Arial Narrow Bold', sans-serif;
+}
+
+.wrapper {
+    width: 1024px;
+    margin: auto;
+    padding: 20px 0px 20px 0px;
+}
+
+/*
+* menu
+*/
+nav {
+    background-color: #222831;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav > .wrapper {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    align-items: center;
+}
+
+.menu {
+    width: 50%;
+    border: 1px;
+}
+
+.menu ul {
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    justify-content: space-between;
+    font-size: 16px;
+}
+
+.menu > ul > li > a {
+    text-decoration: none;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo > img {
+    height: 50px;
+}
+
+/*
+* Hero/Jumbotron
+*/
+
+header {
+    background: url(bgweb1.jpeg);
+    height: 100vh;
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+    font-family: "Kanit", sans-serif;
+    letter-spacing: 6px;
+}
+
+.header-opacity {
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.5;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.header-jumbotron {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.header-jumbotron > h4 {
+    color:  #948979;
+    font-size: 2rem;
+    margin: 0px;
+    padding: 5px;
+    text-align: justify;
+}
+
+.header-jumbotron > h5 {
+    color: white;
+    margin: 0px;
+    padding: 0px;
+    font-size: 3.5rem;
+    line-height: 4rem;
+    text-transform: uppercase;
+}
+
+.header-jumbotron > p {
+    padding: 5px;
+    margin: 0px 5px 20px 5px;
+    color: #fff;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    text-shadow: none;
+}
+
+.button {
+    background-color: #948979;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    font-family: "Kanit", sans-serif;
+}
+.button-xl {
+    font-size: 1.4rem;
+    padding: 20px;
+}
+
+.button > .scaleX:hover {
+    transform: scaleX(1.5);
+}
+
+/*
+* statistic
+*/
+#statistic {
+    background-color: #948979;
+    color: white;
+    font-family: "Kanit", sans-serif;
+}
+
+#statistic > .wrapper {
+    padding: 50px;
+    width: 80%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#statistic > .wrapper > div {
+    text-align: center;
+}
+
+#statistic > .wrapper > div > p {
+    font-size: 2.5rem;
+    margin: 0px;
+    padding: 0px;
+}
+
+#statistic > .wrapper > p > i {
+    margin-right: 10px;
+}
+
+#statistic > .wrapper > div > small {
+    font-size: 1rem;
+}
+
+/*
+* premium course
+*/
+
+#my-experience {
+    background-color: #222831;
+    color: #fff;
+}
+
+#my-experience > .wrapper {
+    padding: 50px 0px 50px 0px;
+}
+
+#my-experience > .wrapper > h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0%;
+    padding: 0%;
+    font-family: "Kanit", sans-serif;
+}
+
+#my-experience > .wrapper > h4 > span {
+    color: #948979;
+    padding: 5px;
+}
+
+#my-experience > .wrapper > p {
+    text-align: center;
+    margin: 0px;
+    padding: 5px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    grid-gap: 50px;
+    padding: 10px;
+}
+.grid > .item {
+    border: 1px solid #666;
+    background-color: #948979;
+    border-radius: 6px;
+    position: relative;
+}
+
+.grid > .item > img {
+    width: 15%;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.grid > .item > .item-detail {
+    padding: 30px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    width: 70%;
+}
+
+.grid > .item > .item-detail > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+}
+
+.grid > .item > .item-detail > div > small {
+    color: #fff;
+    font-size: 1rem;
+    font-style: italic;
+}
+
+/*
+*Tentang Saya
+*/
+
+#tentang-saya {
+    background-color: white;
+    color: #222831;
+}
+
+#tentang-saya > .wrapper {
+    padding: 50px 0px 50px 0px;
+}
+
+#tentang-saya > .wrapper > h4 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin: 0%;
+    padding: 0%;
+    font-family: "Kanit", sans-serif;
+}
+
+#tentang-saya > .wrapper > p {
+    text-align: center;
+    margin: 0px;
+    padding: 0px;
+    margin-bottom: 50px;
+}
+
+#tentang-saya > .wrapper > div {
+    display: flex;
+    width: 70%;
+    margin: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#tentang-saya > .wrapper > div > .foto {
+    width: 30%;
+}
+
+#tentang-saya > .wrapper > div > .foto > img {
+    max-width: 100%;
+}
+
+#tentang-saya > .wrapper > div > .desc {
+    width: 70%;
+    padding: 20px;
+    margin: 10px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+
+#tentang-saya > .wrapper > div > .desc > p {
+    margin: 0px 0px 10px 0px;
+    font-size: 1rem;
+    line-height: 1.9rem;
+}
+
+#tentang-saya > .wrapper > div > .desc > .social {
+    display: flex;
+    width: 20%;
+    justify-content: space-between;
+    font-size: 1.3rem;
+}
